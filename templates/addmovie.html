@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+
+<form action="/" method ="POST" enctype="multipart/form-data" >
+
+    <h3>Title:</h3>
+    <input type="text" name="tt" id="tt"> 
+    <h3> Image:</h3>
+    <input type="file" name="image">
+    <h3>Genere:</h3>
+    <input type="text" name="gen" id="gen">
+    <h3>Rating:</h3>
+    <input type="text" name="r" id="r">
+    <h3>Description:</h3>
+    <input class="description" type="text" name="desc" id="desc">
+    <br>
+    <input type="submit" value="ADD" id="Button">
+
+</form>
+
+{% endblock %}

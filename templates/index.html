@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+
+
+
+<a class="button" href="{{url_for('addmovie')}}">ADD MOVIE</a>
+
+
+<div class="moviescontainer">
+
+    {% for m in allmovies%}
+    <div class="moviecards">
+    <img src="{{ url_for('static', filename=m.image) }}" class="poster">
+    <h2> {{m.tit}} </h2>
+    <h3> Genre: {{m.genr}} </h3>
+    <h3> Rating: {{m.rate}}   </h3>
+    <p>  {{m.desc}} </p>
+    <a class="delete" href="{{ url_for('delete', id=m.id) }}">delete</a> <a class="edit" href="{{ url_for('edit', id=m.id) }}">edit</a>
+    </div>
+    {% endfor %}
+    
+</div>
+
+
+
+
+{% endblock %}

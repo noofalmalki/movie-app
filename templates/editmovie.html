@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block head %}
+
+{% endblock %}
+
+{% block body %}
+
+<form action="/" method ="POST" enctype="multipart/form-data" >
+
+    <h3>Title:</h3>
+    <input type="text" name="tt" id="tt" value="{{editm.tit}}""> 
+    <h3> Image:</h3>
+    <input type="file" name="image" value="{{editm.image}}"">
+    <h3>Genere:</h3>
+    <input type="text" name="gen" id="gen" value="{{editm.genr}}"">
+    <h3>Rating:</h3>
+    <input type="text" name="r" id="r" value="{{editm.rate}}"">
+    <h3>Description:</h3>
+    <textarea name="desc">{{editm.desc}}</textarea>
+    <br>
+    <input type="submit" value="ADD" id="Button">
+
+</form>
+
+{% endblock %}
